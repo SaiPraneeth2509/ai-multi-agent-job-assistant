@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+.cache/
+*.log
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+node_modules/
+
+# Docker
+*.pid
+*.db
+*.sock
+
+# Model cache
+/root/.cache/huggingface/

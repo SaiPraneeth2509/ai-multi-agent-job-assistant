@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  ai_assistant_app:
+    build: .
+    container_name: ai_assistant_app
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
