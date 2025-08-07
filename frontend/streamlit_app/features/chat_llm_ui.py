@@ -20,7 +20,7 @@ def generate_response(model, tokenizer, prompt, max_new_tokens=150):
 
 
 def run(model, tokenizer):
-    st.title("💬 Chat with Persistent Memory")
+    st.title("💬 ChatPhi2")
 
     # Display memory
     messages = chat_memory.memory.chat_memory.messages
